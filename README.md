@@ -1,6 +1,6 @@
 # Saudações! Venícius aqui
 
-[![Typing SVG](https://readme-typing-svg.demolab.com/?color=00FFFF&size=35&center=true&vCenter=true&width=1000&lines=Tenho+19+anos;Sou+do+litoral+Pernambucano;Sou+dev+front-end...;...+E+back-end+também;I+Love+Coding+:%29)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com/?color=00FFFF&size=35&center=true&vCenter=true&width=1000&lines=Tenho+20+anos;Sou+do+litoral+Pernambucano;Sou+dev+front-end...;...+E+back-end+também;I+Love+Coding+:%29)](https://git.io/typing-svg)
 
 Me chamo **Venícius Miguel** e sou um desenvolvedor full-stack que trabalha com JavaScript e suas tecnologias (como Node e React), além de implementar soluções escaláveis e modernas para web e backend.
 
